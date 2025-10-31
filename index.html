@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbearia Steh - Estilo e Tradição em Cada Corte!</title>
+    <link
+      rel="icon"
+      href="./assets/img/favicon.ico"
+      type="image/x-icon"
+      sizes="32x32"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- Tela de carregamento inicial -->
+    <div id="splash-screen">
+      <div class="splash-content">
+        <img src="./assets/img/logo.png" alt="Logo Barbearia Steh" class="splash-logo" />
+        <h1>Barbearia Steh</h1>
+        <p>Estilo e Tradição em Cada Corte</p>
+        <div class="loading-bar">
+          <div class="loading-progress"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="scroll-progress" style="width: 0%"></div>
+    <div class="menu-overlay"></div>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <img src="./assets/img/logo.png" alt="Logo Barbearia Steh" />
+        </div>
+        <nav class="nav">
+          <div class="close-menu-btn" aria-label="Fechar menu">
+            <i class="fas fa-times"></i>
+          </div>
+          <h2 class="nav-title">MENU PRINCIPAL</h2>
+          <ul class="nav-list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#serviços">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <div
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <h2>Bem-vindo à Barbearia Steh</h2>
+        <p>Agende seu horário e tenha uma experiência de barbearia única.</p>
+        <a href="#agendamento" class="btn-hero"
+          ><span>Agende seu horário</span></a
+        >
+      </div>
+    </section>
+    <!-- Service Section-->
+    <section id="serviços" class="services">
+      <div class="container">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-cut"></i>
+            </div>
+            <h3 class="service-title">Corte masculino</h3>
+            <p class="service-description">
+              Cortes mordernos e tradicionais para todos os estilos.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <span class="icon-razor" aria-hidden="true"></span>
+            </div>
+            <h3 class="service-title">Barba e Sobrancelha</h3>
+            <p class="service-description">
+              Tratamento completo para barba e sobrancelha.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-child"></i>
+            </div>
+            <h3 class="service-title">Corte Infantil</h3>
+            <p class="service-description">
+              Ambiente amigável para cortes especiais para crianças.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-gem"></i>
+            </div>
+            <h3 class="service-title">Platinado</h3>
+            <p class="service-description">
+              Tratamento especializado para platinar seu cabelo.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-ruler-horizontal"></i>
+            </div>
+            <h3 class="service-title">Reflexo Alinhado</h3>
+            <p class="service-description">
+              Especialização em tintura para o reflexo alinhado.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-shopping-bag"></i>
+            </div>
+            <h3 class="service-title">Pacotes Especiais</h3>
+            <p class="service-description">
+              Oferecemos pacotes especiais para atender às necessidades
+              individuais de nossos clientes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section id="sobre" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2 class="section-title" id="title-about">Sobre Nós</h2>
+            <p>
+              A Barbearia Steh é uma instituição comprometida com a excelência
+              na barbearia. Fundada em 2019, nossa barbearia tem como objetivo
+              proporcionar um ambiente acolhedor e profissionais qualificados
+              para atender às necessidades de nossos clientes.
+            </p>
+            <p>
+              Nosso espaço foi pensado para que você se sinta em casa, com um
+              ambiente acolhedor e profissionais altamente qualificados. Aqui,
+              cada cliente recebe um atendimento personalizado, respeitando seu
+              estilo e personalidade.
+            </p>
+          </div>
+          <div class="about-image">
+            <img
+              src="./assets/img/logo.png"
+              alt="Logo da Barbearia Steh"
+              width="400"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- testimonials section -->
+    <section id="depoimentos" class="testimonials">
+      <div class="section">
+        <h2 class="section-title">Avaliações dos nossos clientes</h2>
+        <div class="testimonials-grid">
+          <div class="testimonials-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonials-text">
+              "Ótimo lugar para reencontrar os amigos e ter uma prosa super
+              agradável e claro saindo com estilo depois de aquele talento com
+              os melhores barbeiros(a)"
+            </p>
+            <p class="testimonial-author">Daniel Neves</p>
+            <a
+              id="testimonial-link"
+              class="btn btn-avaliation"
+              href="https://share.google/B1qQQdWp7Xzpuilyt"
+              target="_blank"
+            >
+              Ver avaliação completa <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+          <div class="testimonials-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonials-text">
+              "Lugar ótimo pra corta cabelo...povo simpático ..shoow de bola lá
+              nuuu🥰😊☺️"
+            </p>
+            <p class="testimonial-author">Hudson Souza</p>
+            <a
+              id="testimonial-link2"
+              class="btn btn-avaliation"
+              href="https://share.google/ocJFld3dxZ5mTGAyU"
+              target="_blank"
+            >
+              Ver avaliação completa <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+          <div class="testimonials-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonials-text">
+              "Toop de mais,trata os clientes muito bom, Sem comparação com as
+              outras..."
+            </p>
+            <p class="testimonial-author">Hitalo rafael</p>
+            <a
+              id="testimonial-link3"
+              class="btn btn-avaliation"
+              href="https://share.google/6IJBOaQkKnfS6FjK8"
+              target="_blank"
+            >
+              Ver avaliação completa <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--booking section-->
+    <section id="agendamento" class="booking">
+      <div class="container">
+        <div class="booking-content">
+          <h2 class="section-title">Agende seu horário agora mesmo!</h2>
+          <p>
+            Agende seu horário de forma simples e prática através do nosso link!
+          </p>
+          <p>Consulte horários disponiveis.</p>
+          <a
+            href="https://online.maapp.com.br/Barbeariadasteh"
+            class="btn btn-primary btn-large"
+            target="_blank"
+            >Agendar com um clique</a
+          >
+        </div>
+      </div>
+    </section>
+    <!--footer-->
+    <footer id="contato" class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <img
+              src="./assets/img/logo.png"
+              alt="Logo Barbearia Steh"
+              class="footer-logo"
+            />
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Rua Mário Teixeira, Nº 283,
+              centro, Juatuba-MG
+            </p>
+            <p>
+              <i class="fas fa-clock"></i> Terça-Sexta: 9h às 19h | Sábado: 9h
+              às 16h
+            </p>
+            <p><i class="fas fa-phone"></i> (31) 99398-1392</p>
+          </div>
+          <div class="footer-social">
+            <h3>Siga-nos</h3>
+            <div class="social-icons">
+              <a
+                href="https://www.instagram.com/barbearia_da_steh?igsh=MWloeXh0dXJtMWpocg=="
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.facebook.com/share/1hJHv3pegN/?mibextid=wwXIfr"
+                target="_blank"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a
+                href="https://web.whatsapp.com/send?phone=5531993981392&text=Olá,%20gostaria%20de%20agendar%20meu%20horário!"
+                target="_blank"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Barbearia Steh. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Script para a barra de progresso de rolagem
+      window.addEventListener("scroll", function () {
+        const scrollProgress = document.getElementById("scroll-progress");
+        const totalHeight = document.body.scrollHeight - window.innerHeight;
+        const progress = (window.pageYOffset / totalHeight) * 100;
+        scrollProgress.style.width = progress + "%";
+      });
+    </script>
+  </body>
+</html>
